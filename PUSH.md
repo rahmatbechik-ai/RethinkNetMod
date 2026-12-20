@@ -21,12 +21,12 @@ git push -u origin main
 ```
 
 Kalau GitHub minta login:
-- guna **GitHub Credential Manager** bila popup browser muncul, atau
-- pasang GitHub CLI dan login:
+- guna GitHub CLI (disyorkan kerana credential manager browser gagal pada mesin ini):
 
 ```powershell
 winget install --id GitHub.cli -e --source winget
-gh auth login
+gh auth login --device-code --git-protocol https --hostname github.com
+# ikut arahan: buka https://github.com/device dan masukkan kod
 git push -u origin main
 ```
 
