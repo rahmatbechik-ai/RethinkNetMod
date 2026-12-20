@@ -1,5 +1,7 @@
 # RethinkNetMod (scaffold)
 
+GitHub repo: https://github.com/rahmatbechik-ai/RethinkNetMod
+
 Android app scaffold that combines:
 
 - **Rethink-style DNS + firewall**: DNS endpoint selection, domain blocking hook, per-app allow/block/bypass rules.
