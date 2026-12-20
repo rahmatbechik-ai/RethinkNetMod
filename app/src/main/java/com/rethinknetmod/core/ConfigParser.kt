@@ -232,12 +232,6 @@ object ConfigParser {
         )
     }
 
-    private fun normalizeJson(raw: String): String = try {
-        JSONObject(raw).toString(2)
-    } catch (_: Exception) {
-        raw
-    }
-
     private fun decodeBase64(s: String): String {
         val clean = s.replace('-', '+').replace('_', '/').trim()
         val padded = clean + "=".repeat((4 - clean.length % 4) % 4)
